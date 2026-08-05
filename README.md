@@ -1,1 +1,1 @@
-# PlozyVE-Releases
+# plozyve-releases
